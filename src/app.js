@@ -14,5 +14,8 @@ app.get('/', (req, res) => {
  
 app.use('/api/auth', require('../src/routes/user/auth.routes'));
 app.use("/api/roles", roleRoutes);
+app.use('/api/doctor', require('./routes/doctor/doctor.routes'));
+app.use('/api/admin', require('./routes/admin.routes'));
+
 
 module.exports = app;

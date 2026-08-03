@@ -33,6 +33,11 @@ const userSchema = new mongoose.Schema({
         default: null,
         
     },
+    role: {
+        type: mongoose.Schema.Types.ObjectId,
+        ref: 'Role',
+        required: true
+    }
     
 })
 userSchema.pre('save', async function(next) {
